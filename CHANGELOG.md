@@ -9,3 +9,9 @@
 - Added T-01 user login feature documentation.
 - Updated project features.
 
+## T-02: User Registration
+
+- Allow new users to enter their name.
+- Allow users to enter their email.
+- Allow users to create a password.
+- Register users with valid information.
