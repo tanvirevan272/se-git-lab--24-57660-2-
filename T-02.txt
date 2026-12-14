@@ -1,0 +1,14 @@
+
+
+
+As a new user, I want to create an account so that I can access the system.
+
+Acceptance Criteria:
+
+User can enter their name.
+
+User can enter email.
+
+User can create a password.
+
+Registration should be successful with valid information.
